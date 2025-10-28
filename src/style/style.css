@@ -194,6 +194,7 @@ body {
 }
 .item:nth-child(2) h5 {
     font-size: 13px;
+    marin-top: 15px;
     display: flex;
     justify-content: left;          /* Note: should be justify-content: flex-start; */
     z-index: 100;                   /* Ensure text appears above other elements */
@@ -210,4 +211,5 @@ body {
 .btn:hover {
     background-image: linear-gradient(45deg, #5ac65e 0%, #94e4ab 100%);
     transition: 30s ease;
+
 }
